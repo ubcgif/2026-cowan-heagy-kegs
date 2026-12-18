@@ -39,13 +39,11 @@ project:
     - Electromagnetics
     - Finite volume
     - Numerical simulation
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: pdf
       url: dccowan-kegs-2026.pdf
-      static: true
     - title: slides
       url: dccowan-kegs-2026-slides.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
